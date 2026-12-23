@@ -1,6 +1,6 @@
 # Crypto ETF Tracker
 
-Daily net flows of US spot Bitcoin and Ethereum ETFs. Flask API with a plain JavaScript and Chart.js front end, deployed on Vercel.
+Daily net flows of US spot Bitcoin and Ethereum ETFs. Flask API with a plain JavaScript front end that draws its own SVG charts, deployed on Vercel.
 
 ## Data
 
