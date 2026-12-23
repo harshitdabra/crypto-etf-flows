@@ -4,7 +4,7 @@ Daily net flows of US spot Bitcoin and Ethereum ETFs. Flask API with a plain Jav
 
 ## Data
 
-* `backend/data/flows_snapshot.json` holds daily totals from 1 December 2025 to 21 December 2026. Source: [Farside Investors](https://farside.co.uk). The app works with this alone.
+* `backend/data/flows_snapshot.json` holds daily totals from 1 December 2025 to 22 December 2026. Source: [Farside Investors](https://farside.co.uk). The app works with this alone.
 * Set `COINMICO_API_KEY` to add newer days automatically. The key is free: https://docs.coinmico.com
 
 Every page shows the last trading day it has data for. Periods such as "Last 7 Days" end on that day.
