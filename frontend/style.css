@@ -79,7 +79,6 @@ td { padding: 0.55rem 0; border-bottom: 1px solid var(--line); }
 td:last-child { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
 td:nth-child(2) { color: var(--soft); }
 .source { margin-top: 4rem; max-width: 70ch; color: var(--soft); }
-.source a { color: var(--ink); }
 
 #tip {
   position: fixed;

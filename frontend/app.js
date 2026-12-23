@@ -173,7 +173,7 @@ function render() {
       <div><h2>Biggest days out</h2><table>${records(keys, -1)}</table></div>
     </section>
 
-    <p class="source">Source: ${data.source === "Coinmico" ? "Coinmico, with history from " : ""}<a href="https://farside.co.uk" rel="noopener">Farside Investors</a>. Net flow is new money in minus money taken out, added up across all US spot funds.</p>`;
+    <p class="source">Net flow is new money in minus money taken out, added up across all US spot funds.</p>`;
 
   const all = keys.flatMap((k) => rows.map((r) => r[ASSETS[k].key]));
   const pad = (Math.max(0, ...all) - Math.min(0, ...all)) * 0.04;
