@@ -29,18 +29,11 @@ def _respond(payload, live):
 
 
 @app.route('/')
-def index():
-    return send_from_directory(app.static_folder, 'index.html')
-
-
 @app.route('/bitcoin-etf')
-def bitcoin_etf():
-    return send_from_directory(app.static_folder, 'bitcoin-etf.html')
-
-
 @app.route('/ethereum-etf')
-def ethereum_etf():
-    return send_from_directory(app.static_folder, 'ethereum-etf.html')
+def index():
+    # One page serves all three: it reads the path to pick the funds
+    return send_from_directory(app.static_folder, 'index.html')
 
 
 @app.route('/api/etf/combined')
