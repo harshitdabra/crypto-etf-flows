@@ -1,7 +1,7 @@
 import os
 import sys
 
-from flask import Flask, jsonify, request, send_from_directory
+from flask import Flask, jsonify, redirect, request, send_from_directory
 from flask_cors import CORS
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -33,6 +33,12 @@ def _respond(payload):
 def index():
     # One page serves all three: it reads the path to pick the funds
     return send_from_directory(app.static_folder, 'index.html')
+
+
+@app.route('/<any("bitcoin-etf", "ethereum-etf"):page>.html')
+@app.route('/<any("bitcoin-etf", "ethereum-etf"):page>/')
+def old_address(page):
+    return redirect(f'/{page}', code=301)
 
 
 @app.route('/api/etf/combined')
